@@ -37,14 +37,14 @@
     "@solana/instructions": "3.0.3",
     "@solana/transaction-messages": "3.0.3",
     "@solana/transactions": "3.0.3",
-    "@tetherto/wdk-utils": "1.0.0-beta.12",
-    "@tetherto/wdk-wallet": "1.0.0-beta.22",
+    "@tetherto/wdk-utils": "1.0.0-beta.18",
+    "@tetherto/wdk-wallet": "1.0.0-beta.28",
     "@ton/core": "0.61.0",
-    "bare-node-runtime": "^1.5.3"
+    "bare-wdk-runtime": "^3.0.2"
   },
   "devDependencies": {
-    "@tetherto/wdk-wallet-solana": "1.0.0-beta.16",
-    "@tetherto/wdk-wallet-solana-gasless": "1.0.0-beta.7",
+    "@tetherto/wdk-wallet-solana": "1.0.0-beta.23",
+    "@tetherto/wdk-wallet-solana-gasless": "1.0.0-beta.10",
     "cross-env": "10.0.0",
     "jest": "30.0.5",
     "litesvm": "1.6.1",
